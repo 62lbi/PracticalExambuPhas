@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <h1> Registration Form</h1>
+        <label for="Full Name">Full Name</label><br> <!-- asking name-->
+        <input type="text" id="FullName" placeholder=" ">
+        <br><br>
+        <label for="DoB">Date of Birth</label><br><!-- asking date of birth-->
+        <input type="month" id="DoB" name="DoB">
+        <br><br>
+        <label for="Gender">Gender</label><br><!-- asking gender-->
+        <input type="radio" id="Male" name="Gender" value="Male"> Male
+        <input type="radio" id="Female" name="Gender" value="Female"> Female
+        <br><br>
+        <label for="religion">Religion</label><br> <!-- asking religion-->
+        <select name="religion" id="religion">
+            <option value="">-- Select Religion --</option>
+            <option value="Islam">Islam</option>
+            <option value="Christian">Christian</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+        <label>How did you get information about SMK Telkom Malang?</label><br>
+        <input type="checkbox" id="brochure" name="information" value="Brochure">
+        <label for="brochure">Brochure</label><br>
+        <input type="checkbox" id="newspaper" name="information" value="Newspaper">
+        <label for="newspaper">Newspaper</label><br>
+        <input type="checkbox" id="banner" name="information" value="Banner">
+        <label for="banner">Banner</label><br>
+        <input type="checkbox" id="website" name="information" value="Website">
+        <label for="website">Website</label><br>
+        <input type="checkbox" id="friend" name="information" value="Friend">
+        <label for="website">Friend</label><br>
+    </form>
+    <br>
+    <button type="submit">Submit</button>
+    <button type="cancel">Cancel</button>
+</body>
+</html>
